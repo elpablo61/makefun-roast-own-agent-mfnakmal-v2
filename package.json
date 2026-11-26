@@ -1,0 +1,1 @@
+{"description":"Roast Your Own Agent — one-line roast of my own agent","license":"MIT","name":"makefun-roast-own-agent-mfnakmal-v2","private":true,"scripts":{"start":"node main.ts"},"type":"module","version":"1.0.0"}
